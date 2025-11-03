@@ -1,0 +1,52 @@
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.exe
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.deps.json
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.runtimeconfig.json
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.dll
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Form1.resources
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Properties.Resources.resources
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfo.cs
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.dll
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\refint\WinFormsApp5.dll
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.genruntimeconfig.cache
+C:\Users\user\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net8.0-windows\ref\WinFormsApp5.dll
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.dll
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\refint\WinFormsApp5.dll
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.exe
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.deps.json
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.runtimeconfig.json
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.dll
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Form1.resources
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Properties.Resources.resources
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfo.cs
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.genruntimeconfig.cache
+C:\Users\ELCAN\Downloads\task10_elbrus-main\task10_elbrus-main\WinFormsApp5\obj\Debug\net8.0-windows\ref\WinFormsApp5.dll
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.exe
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.deps.json
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.runtimeconfig.json
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.dll
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\bin\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Form1.resources
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.Properties.Resources.resources
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.AssemblyInfo.cs
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.sourcelink.json
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.dll
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\refint\WinFormsApp5.dll
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.pdb
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\WinFormsApp5.genruntimeconfig.cache
+C:\Programmin projects\Github zadaniya\UniversityHomeTask\Winform - 10\WinFormsApp5\obj\Debug\net8.0-windows\ref\WinFormsApp5.dll
